@@ -8,6 +8,12 @@ switch($p){
     case 'detail-mhs': require_once "detail-mahasiswa.php"; break;
     case 'add-mhs': require_once "tambah-mahasiswa.php"; break;
     case 'mahasiswa': require_once "mahasiswa.php"; break;
+    case 'add-dosen': require_once "tambah-dosen.php"; break;
+    case 'add-pegawai': require_once "tambah-pegawai.php"; break;
+    case 'edit-dosen': require_once "edit-dosen.php"; break;
+    case 'detail-dosen': require_once "detail-dosen.php"; break;
+    case 'edit-pegawai': require_once "edit-pegawai.php"; break;
+    case 'detail-pegawai': require_once "detail-pegawai.php"; break;
 
     case 'dosen': require_once "dosen.php"; break;
     case 'pegawai': require_once "pegawai.php";  break;

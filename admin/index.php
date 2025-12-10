@@ -265,7 +265,7 @@ if($_SESSION['isLogin']==false or $_SESSION['level'] !="admin"){
         <!--begin::Sidebar Brand-->
         <div class="sidebar-brand">
           <!--begin::Brand Link-->
-          <a href="../index.html" class="brand-link">
+          <a href="#" class="brand-link">
             <!--begin::Brand Image-->
             <img
               src="../assets/img/AdminLTELogo.png"
